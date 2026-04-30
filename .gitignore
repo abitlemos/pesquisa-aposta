@@ -1,0 +1,12 @@
+.env
+.env.local
+.DS_Store
+node_modules/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Build artefacts
+*.bak

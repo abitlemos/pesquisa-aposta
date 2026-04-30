@@ -1,0 +1,24 @@
+frente1	cold-start-dl-fashion	fashion new product cold start demand forecasting deep learning
+frente1	multimodal-fashion-clip	multimodal demand forecasting fashion CLIP visual textual features
+frente1	pre-launch-signals	pre-launch sales forecasting fashion pre-order wishlist signals
+frente1	early-velocity-firstdays	early sales velocity prediction first days launch fashion retail
+frente1	zalando-research	Zalando Research demand forecasting fashion paper
+frente1	amazon-science-newproduct	Amazon Science new product demand forecast cold start retail
+frente1	alibaba-fashion-forecast	Alibaba fashion demand forecasting paper KDD
+frente1	transformer-fashion-demand	transformer attention fashion demand forecasting time series
+frente1	recsys-fashionxrecsys	fashionXrecsys workshop demand forecasting paper
+frente1	xgboost-vs-deep-bench	XGBoost LightGBM versus deep learning fashion forecasting benchmark
+frente1	hierarchical-forecast-fashion	hierarchical demand forecasting fashion N-BEATS DeepAR
+frente1	wape-mape-evaluation	WAPE MAPE NDCG fashion forecasting evaluation metric
+frente3	shap-attribute-fashion	SHAP feature attribution demand forecasting fashion attributes
+frente3	uplift-modeling-retail	uplift modeling retail product attribute causal
+frente3	fashion-clip-embeddings	fashion-CLIP fashion embedding visual representation paper
+frente3	dino-fashion-attribute	DINO self-supervised fashion attribute representation
+frente3	pattern-print-deep-learning	fashion print pattern recognition deep learning embedding
+frente3	visual-novelty-catalog	visual novelty product image catalog fashion deep learning
+frente3	cross-cultural-visual-pref	cross-cultural visual fashion preference brazil united states
+frente3	inditex-zara-patent	Inditex Zara patent fashion attribute machine learning
+frente3	amazon-fashion-pattern-patent	Amazon fashion pattern texture analysis patent USPTO
+frente3	color-palette-sales-fashion	color palette analysis fashion sales prediction paper
+frente3	attribute-interaction	attribute interaction effects fashion sales prediction
+frente3	cvpr-fashion-workshop	CVPR fashion workshop attribute embedding paper
